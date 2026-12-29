@@ -1,0 +1,11 @@
+{
+  "name": "tailwind-canonical-memory",
+  "private": true,
+  "scripts": {
+    "measure": "node --expose-gc --max-old-space-size=3072 repro.mjs 100 && node --expose-gc --max-old-space-size=3072 repro.mjs 2500",
+    "worker": "node --expose-gc worker.mjs"
+  },
+  "dependencies": {
+    "tailwindcss": "4.3.5"
+  }
+}
