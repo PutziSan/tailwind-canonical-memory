@@ -1,1 +1,3 @@
 node_modules/
+/tailwindcss
+/theme.css

@@ -1,8 +1,7 @@
 import { __unstable__loadDesignSystem } from 'tailwindcss'
+import { themeColors } from './colors.mjs'
 
-const colors = Array.from({ length: Number(process.argv[2]) }, (_, i) =>
-  `--color-test-${i}: #${i.toString(16).padStart(6, '0')};`
-).join('\n')
+const colors = themeColors(Number(process.argv[2]))
 const design = await __unstable__loadDesignSystem(`@theme { ${colors} }`)
 
 for (let calls = 0; calls <= 2; calls++) {
